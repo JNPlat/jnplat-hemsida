@@ -113,6 +113,31 @@ function footer(f) {
   ].filter(Boolean).join("\n");
 }
 
+// Företagsuppgifter till Google (JSON-LD). Hämtas från content/foretag.json.
+// Gatuadressen tas inte med: Google-profilen visar bara serviceområdet.
+function jsonLd(f, imageUrl) {
+  const phone = clean(f.phone).replace(/[^\d+]/g, "").replace(/^0/, "+46");
+  const town = clean(f.postal).replace(/^[\d\s]+/, "");
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    "@id": "https://jnplat.se/#foretag",
+    "name": clean(f.name),
+    "url": "https://jnplat.se/",
+    "logo": "https://jnplat.se/logo/favicon-512.png",
+    "image": imageUrl,
+    "telephone": phone,
+    "email": clean(f.email),
+    "address": { "@type": "PostalAddress", "addressLocality": town, "addressRegion": "Stockholms län", "addressCountry": "SE" },
+    "areaServed": [{ "@type": "City", "name": "Stockholm" }, { "@type": "City", "name": town }],
+    "founder": { "@type": "Person", "name": clean(f.contactPerson) },
+    "knowsAbout": Object.values(serviceLabels),
+    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Tjänster", "itemListElement": services.map((id) => ({
+      "@type": "Offer", "itemOffered": { "@type": "Service", "name": serviceLabels[id], "url": `https://jnplat.se/tjanster/${id}.html` } })) }
+  };
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
 // ---------- Startsidan ----------
 
 function startsida(c, f, t) {
@@ -135,7 +160,8 @@ function startsida(c, f, t) {
       share.size ? `<meta property="og:image:width" content="${share.size.w}">` : "",
       share.size ? `<meta property="og:image:height" content="${share.size.h}">` : "",
       `<meta name="twitter:card" content="summary_large_image">`,
-      `<meta name="twitter:image" content="${esc(shareUrl)}">`
+      `<meta name="twitter:image" content="${esc(shareUrl)}">`,
+      `<script type="application/ld+json">${jsonLd(f, shareUrl)}</script>`
     ].filter(Boolean).join("\n"),
     "hem.phone": optional(f.phone, `<p class="hero-phone">eller ring <a href="${tel(f.phone)}">${esc(clean(f.phone))}</a></p>`),
     "tjanster.head": [eyebrow(tj.eyebrow), `<h2>${esc(clean(tj.title))}</h2>`].filter(Boolean).join("\n"),
@@ -251,7 +277,7 @@ function tjanst(id, t, f) {
   const points = list(item.points).map(clean).filter(Boolean);
   if (!points.length) errors.push(`${label}: minst en punkt behövs.`);
   return {
-    "seo": `<title>${label} | ${esc(clean(f.name))}</title><meta name="description" content="${esc(clean(item.seoDescription))}">`,
+    "seo": `<title>${label} i Stockholm | ${esc(clean(f.name))}</title><meta name="description" content="${esc(clean(item.seoDescription))}">`,
     "image": img(item.image, label, `${label}, toppbild`, 'fetchpriority="high"', "../"),
     "copy": [
       eyebrow(item.eyebrow),
