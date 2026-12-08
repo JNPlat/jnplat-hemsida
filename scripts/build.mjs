@@ -124,7 +124,7 @@ function jsonLd(f, imageUrl) {
     "@id": "https://jnplat.se/#foretag",
     "name": clean(f.name),
     "url": "https://jnplat.se/",
-    "logo": "https://jnplat.se/logo/favicon-512.png",
+    "logo": "https://jnplat.se/logo/kupol-512.png",
     "image": imageUrl,
     "telephone": phone,
     "email": clean(f.email),
