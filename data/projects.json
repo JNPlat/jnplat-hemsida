@@ -146,5 +146,24 @@
     ],
     "imagePosition": "50% 50%",
     "published": true
+  },
+  {
+    "title": "Ljusstakar, Botkyrka Kyrka · 2026",
+    "service": "specialprojekt",
+    "description": "Som anställd på Bång & Lewerth fick jag förtroendet att göra nya ljusstakar till Botkyrka kyrka. De gamla stakarna var slitna efter många års bruk och fick vara förlaga. Varje ljushållare, droppskål och vinklad profil är formad för hand i bleckplåt och fäst med mässingsskruv. Ett pilligt och rogivande arbete, där varje detalj skulle bli lika.",
+    "images": [
+      "images/projekt/img-4217.jpg",
+      "images/projekt/img-4197.jpg",
+      "images/projekt/img-4208.jpg",
+      "images/projekt/img-4212.jpg",
+      "images/projekt/img-4218.jpg",
+      "images/projekt/img-4217-1.jpg",
+      "images/projekt/img-4230.jpg",
+      "images/projekt/img-4210.jpg",
+      "images/projekt/img-4229.jpg",
+      "images/projekt/img-4213.jpg"
+    ],
+    "imagePosition": "50% 50%",
+    "published": true
   }
 ]
