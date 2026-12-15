@@ -18,13 +18,14 @@
     "title": "Sollentuna kyrka · 2020",
     "service": "restaurering",
     "description": "Sommaren 2020 restaurerades kyrkans torn och spira, och jag var med som anställd på Bång & Lewerth. Lanterninen, med sina rundbågiga öppningar, kläddes i ny kopparplåt, och spiran fick nya beslag ända upp till korset. Varje vinkel och profil anpassades efter den gamla formen. Ett utmanande och lärorikt projekt, och det var här jag tog mitt gesällbrev.",
+    "cover": "images/projekt/sollentuna-kyrka/5.jpg",
     "images": [
-      "images/projekt/sollentuna-kyrka/1.jpg",
-      "images/projekt/sollentuna-kyrka/2.jpg",
       "images/projekt/sollentuna-kyrka/3.jpg",
       "images/projekt/sollentuna-kyrka/4.jpg",
       "images/projekt/sollentuna-kyrka/5.jpg",
-      "images/projekt/sollentuna-kyrka/6.jpg"
+      "images/projekt/sollentuna-kyrka/6.jpg",
+      "images/projekt/sollentuna-kyrka/2.jpg",
+      "images/projekt/sollentuna-kyrka/1.jpg"
     ],
     "imagePosition": "50% 50%",
     "published": true
