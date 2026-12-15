@@ -30,12 +30,13 @@
   }
 
   // Projektets bilder i ordning; den första är projektkortets bild.
+  // Huvudbilden (cover) läggs först om den finns, annars blir första bilden kortbild.
   // Äldre fält (hero, cardImage, gallery) läses också. Inledande / tas bort
   // eftersom sökvägarna används både från roten och från tjanster/.
   function projectImages(project) {
-    const list = Array.isArray(project?.images)
+    const list = [project?.cover, ...(Array.isArray(project?.images)
       ? project.images
-      : [project?.hero, project?.cardImage, ...(Array.isArray(project?.gallery) ? project.gallery : [])];
+      : [project?.hero, project?.cardImage, ...(Array.isArray(project?.gallery) ? project.gallery : [])])];
     return [...new Set(list
       .map((src) => (typeof src === "string" ? src.trim().replace(/^\/+/, "") : ""))
       .filter(Boolean))];

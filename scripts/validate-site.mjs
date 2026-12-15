@@ -163,10 +163,10 @@ if (fs.existsSync(projectsFile)) {
         }
 
         // Samma ordning som site-utils.js projectImages(): images, annars äldre fält.
-        const imagePaths = (Array.isArray(project.images)
+        const imagePaths = [project.cover, ...(Array.isArray(project.images)
           ? project.images
-          : [project.hero, project.cardImage, ...(Array.isArray(project.gallery) ? project.gallery : [])]
-        ).filter((imagePath) => typeof imagePath === "string" && imagePath.trim())
+          : [project.hero, project.cardImage, ...(Array.isArray(project.gallery) ? project.gallery : [])])
+        ].filter((imagePath) => typeof imagePath === "string" && imagePath.trim())
           .map((imagePath) => imagePath.trim().replace(/^\/+/, ""));
         if (project.published !== false && !imagePaths.length) {
           errors.push(`${label} is published but has no images.`);

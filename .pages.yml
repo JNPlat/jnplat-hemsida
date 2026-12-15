@@ -78,11 +78,18 @@ content:
         description: De två första raderna syns direkt i galleriet, resten under Visa mer.
         options:
           maxlength: 1500
+      - name: cover
+        label: Huvudbild
+        type: image
+        description: Bilden som syns på projektkortet och först i galleriet. Lämnas den tom används första bilden under Bilder.
+        options:
+          media: projekt
+          extensions: [jpg, jpeg, png, webp]
       - name: images
         label: Bilder
         type: image
         required: true
-        description: Första bilden blir projektkortets bild. Ordningen här är ordningen i galleriet.
+        description: Bilderna i galleriet, i den här ordningen. Huvudbilden behöver inte finnas med här.
         options:
           media: projekt
           multiple:
@@ -92,7 +99,7 @@ content:
       - name: imagePosition
         label: Bildens placering i kortet
         type: select
-        description: Kortet visar en del av första bilden. Välj vilken del som ska synas.
+        description: Kortet visar en del av huvudbilden. Välj vilken del som ska synas.
         default: "50% 50%"
         options:
           values:
