@@ -243,8 +243,11 @@ function startsida(c, f, t) {
     ].filter(Boolean).join("\n")),
 
     // Bilden är valfri: utan bild skrivs ingenting och CSS döljer bildytan.
+    // imageFit "contain" visar hela bilden (t.ex. en logga) i stället för att fylla och beskära ytan.
     "aktuellt.image": clean(akt.image) ? [
-      img(akt.image, akt.imageAlt, "Aktuellt, bild"),
+      clean(akt.imageFit) === "contain"
+        ? img(akt.image, akt.imageAlt, "Aktuellt, bild").replace("<img ", '<img class="is-contain" ')
+        : img(akt.image, akt.imageAlt, "Aktuellt, bild"),
       optional(akt.imageCredit, `<figcaption>${inline(akt.imageCredit)}</figcaption>`)
     ].filter(Boolean).join("\n") : "",
     "aktuellt.eyebrow": eyebrow(akt.eyebrow),

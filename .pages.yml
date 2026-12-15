@@ -334,6 +334,15 @@ content:
             options:
               media: bilder
               extensions: [jpg, jpeg, png, webp]
+          - name: imageFit
+            label: Hur bilden visas
+            type: select
+            description: Foton fyller ytan (kanterna kan beskäras). Välj Hela bilden för en logga eller illustration.
+            default: cover
+            options:
+              values:
+                - { name: cover, label: "Fyll ytan (foto)" }
+                - { name: contain, label: "Hela bilden (logga)" }
           - { name: imageAlt, component: bildtext }
           - name: imageCredit
             label: Fotograf / källa

@@ -68,6 +68,10 @@
 .contact-background picture { display: contents; }
 
 .hero-image img { object-position: 60% 45%; }
+.current-gallery .current-image-main img.is-contain {
+  object-fit: contain;
+  padding: var(--s4);
+}
 .about-image img { object-position: center bottom; }
 .contact-background img { object-position: center 60%; }
 
