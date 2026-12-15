@@ -81,7 +81,7 @@ content:
       - name: cover
         label: Huvudbild
         type: image
-        description: Bilden som syns på projektkortet och först i galleriet. Lämnas den tom används första bilden under Bilder.
+        description: Bilden som syns på projektkortet. Den visas inte i galleriet. Lämnas den tom används första bilden under Bilder.
         options:
           media: projekt
           extensions: [jpg, jpeg, png, webp]
@@ -89,7 +89,7 @@ content:
         label: Bilder
         type: image
         required: true
-        description: Bilderna i galleriet, i den här ordningen. Huvudbilden behöver inte finnas med här.
+        description: Bilderna i galleriet, i den här ordningen.
         options:
           media: projekt
           multiple:

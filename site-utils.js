@@ -29,21 +29,27 @@
     })[character]);
   }
 
-  // Projektets bilder i ordning; den första är projektkortets bild.
-  // Huvudbilden (cover) läggs först om den finns, annars blir första bilden kortbild.
+  // Galleriets bilder i ordning. Huvudbilden (cover) ingår inte i galleriet.
   // Äldre fält (hero, cardImage, gallery) läses också. Inledande / tas bort
   // eftersom sökvägarna används både från roten och från tjanster/.
   function projectImages(project) {
-    const list = [project?.cover, ...(Array.isArray(project?.images)
+    const list = Array.isArray(project?.images)
       ? project.images
-      : [project?.hero, project?.cardImage, ...(Array.isArray(project?.gallery) ? project.gallery : [])])];
+      : [project?.hero, project?.cardImage, ...(Array.isArray(project?.gallery) ? project.gallery : [])];
     return [...new Set(list
       .map((src) => (typeof src === "string" ? src.trim().replace(/^\/+/, "") : ""))
       .filter(Boolean))];
   }
 
+  // Projektkortets bild: huvudbilden om den finns, annars galleriets första bild.
+  function projectCover(project) {
+    const cover = typeof project?.cover === "string" ? project.cover.trim().replace(/^\/+/, "") : "";
+    return cover || projectImages(project)[0] || "";
+  }
+
   window.JNPlSite = Object.freeze({
     projectImages,
+    projectCover,
     serviceLabel: (id) => services[id]?.label || "Projekt",
     servicePath: (id) => services[id]?.path || "index.html#tjanster",
     serviceIds: Object.freeze(Object.keys(services)),

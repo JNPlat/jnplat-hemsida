@@ -1,5 +1,5 @@
 (async function () {
-  const { serviceLabel, escapeHTML, escapeAttribute, projectImages } = window.JNPlSite;
+  const { serviceLabel, escapeHTML, escapeAttribute, projectImages, projectCover } = window.JNPlSite;
   const serviceIds = window.JNPlSite.serviceIds;
   let serviceId = document.body.dataset.service;
   if (!document.querySelector('[data-project-list]') || !serviceId) return;
@@ -85,7 +85,7 @@
       }).catch(() => {});
       (projects || [])
         .filter(project => project.published !== false && project.service === id)
-        .forEach(project => { const first = projectImages(project)[0]; if (first) preloadImage(`../${first}`); });
+        .forEach(project => { const first = projectCover(project); if (first) preloadImage(`../${first}`); });
     });
   }
 
@@ -221,7 +221,7 @@
     }
 
     list.innerHTML = visibleProjects.map((project, index) => {
-      const image = projectImages(project)[0];
+      const image = projectCover(project);
       const imageMarkup = image
         ? `<img src="../${escapeAttribute(image)}" alt="${escapeAttribute(project.title)}" loading="lazy"${imagePositionStyle(project)}>`
         : '';
