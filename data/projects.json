@@ -19,7 +19,7 @@
     "title": "Sollentuna kyrka · 2020",
     "service": "restaurering",
     "description": "Sommaren 2020 restaurerades kyrkans torn och spira, och jag var med som anställd på Bång & Lewerth. Lanterninen, med sina rundbågiga öppningar, kläddes i ny kopparplåt, och spiran fick nya beslag ända upp till korset. Varje vinkel och profil anpassades efter den gamla formen. Ett utmanande och lärorikt projekt, och det var här jag tog mitt gesällbrev.",
-    "cover": "images/projekt/sollentuna-kyrka/5.jpg",
+    "cover": "images/projekt/sollentuna-kyrka/1.jpg",
     "images": [
       "images/projekt/sollentuna-kyrka/3.jpg",
       "images/projekt/sollentuna-kyrka/4.jpg",
@@ -80,34 +80,6 @@
     "published": true
   },
   {
-    "title": "S:t Johannes Kyrka · 2024 & 2025 -2026",
-    "service": "restaurering",
-    "description": "Som ledande montör på Bång & Lewerth fick jag följa S:t Johannes kyrka i flera omgångar. 2024 restaurerade jag klocktornets visare: de togs ner, lagades och balanserades om i verkstaden. Löken fick samtidigt ny patina. 2025–2026 lades taket om i sin helhet med skiffer och kopparplåt, från de små tornspirorna ner till ränndalar och rännor. Ett av de projekt jag är mest stolt över, även om bilderna tyvärr är färre än jag hade velat.",
-    "images": [
-      "images/projekt/stjohannesrestaurering/IMG_0157.webp",
-      "images/projekt/stjohannesrestaurering/IMG_0145.webp",
-      "images/projekt/stjohannesrestaurering/IMG_0529.webp",
-      "images/projekt/stjohannesrestaurering/IMG_0528.webp",
-      "images/projekt/stjohannesrestaurering/IMG_0095.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2067.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2066.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2266.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2276.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2383.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2384.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2386.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2389.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2584.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2588.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2586.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2739.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2740.webp",
-      "images/projekt/stjohannesrestaurering/IMG_2741.webp"
-    ],
-    "imagePosition": "50% 0%",
-    "published": true
-  },
-  {
     "title": "Högalidskyrkan · 2022 - 2023",
     "service": "restaurering",
     "description": "Som anställd på Bång & Lewerth var jag med och restaurerade Högalidskyrkans två torn, ett av Stockholms mest kända landmärken. Kupolerna täcktes om med skivtäckning i kopparplåt, och oxögonen gjordes nya för hand efter originalet. I verkstaden tillverkade jag trappstegade fönsterbleck som formades efter tegelnischerna, så att varje del skulle passa murverket exakt. Ett stort och lärorikt projekt, där hantverket syns ända uppifrån tornen ner till de minsta detaljerna.",
@@ -149,6 +121,34 @@
       "images/projekt/hogalidrestaurering/img_0230.webp"
     ],
     "imagePosition": "50% 50%",
+    "published": true
+  },
+  {
+    "title": "S:t Johannes Kyrka · 2024 & 2025 -2026",
+    "service": "restaurering",
+    "description": "Som ledande montör på Bång & Lewerth fick jag följa S:t Johannes kyrka i flera omgångar. 2024 restaurerade jag klocktornets visare: de togs ner, lagades och balanserades om i verkstaden. Löken fick samtidigt ny patina. 2025–2026 lades taket om i sin helhet med skiffer och kopparplåt, från de små tornspirorna ner till ränndalar och rännor. Ett av de projekt jag är mest stolt över, även om bilderna tyvärr är färre än jag hade velat.",
+    "images": [
+      "images/projekt/stjohannesrestaurering/IMG_0157.webp",
+      "images/projekt/stjohannesrestaurering/IMG_0145.webp",
+      "images/projekt/stjohannesrestaurering/IMG_0529.webp",
+      "images/projekt/stjohannesrestaurering/IMG_0528.webp",
+      "images/projekt/stjohannesrestaurering/IMG_0095.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2067.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2066.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2266.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2276.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2383.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2384.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2386.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2389.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2584.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2588.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2586.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2739.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2740.webp",
+      "images/projekt/stjohannesrestaurering/IMG_2741.webp"
+    ],
+    "imagePosition": "50% 0%",
     "published": true
   },
   {
